@@ -24,9 +24,9 @@ I built this as a learning project with SQL Server Express (SSMS) and Power BI D
 - Retention is fairly stable across cohorts. There is no single clearly "better" month of customers once you compare cohorts at the same month offsets.
 - Months 18 to 24 on the line chart bounce up, but only the oldest cohorts have data there, so those points are shaky and should not be read as a recovery.
 
-![Cohort retention heatmap](images/cohort_heatmap.png)
+![Cohort retention heatmap](https://github.com/user-attachments/assets/6a19ccdb-ef34-44b4-b1ec-b6e6a6ccf133)
 
-![Average retention by months since first purchase](images/retention_line.png)
+![Average retention by months since first purchase](https://github.com/user-attachments/assets/de34de82-5a75-4614-99ad-59fd1504f441)
 
 ## Repository contents
 
@@ -35,7 +35,6 @@ I built this as a learning project with SQL Server Express (SSMS) and Power BI D
 | `sql/01_load_check.sql` | Row counts and a sample of the raw imported tables |
 | `sql/02_clean_data.sql` | Builds the clean `retail_clean` table and checks the dates |
 | `sql/03_cohort_retention.sql` | Cohort counts query and the `cohort_retention` view |
-| `images/` | The two report pages from Power BI |
 
 The Power BI file itself is not included; the two report pages are shown above.
 
